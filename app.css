@@ -571,6 +571,9 @@ textarea.field.sessnote { background: transparent; padding: 6px 0; border-radius
 mark.hit { background: color-mix(in srgb, var(--accent) 32%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; font-weight: 600; }
 .listrow.tap.top, .toprow > .listrow { background: color-mix(in srgb, var(--accent) 11%, transparent); }
 
+/* History search: the lines with the searched lift stand out */
+.note .ln.qhit { background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 6px; padding-top: 1px; padding-bottom: 1px; }
+
 /* Timeline tab */
 .tl-page.h { max-width: 1040px; }
 .tl-controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 8px; }
