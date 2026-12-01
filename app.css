@@ -574,6 +574,13 @@ mark.hit { background: color-mix(in srgb, var(--accent) 32%, transparent); color
 /* History search: the lines with the searched lift stand out */
 .note .ln.qhit { background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 6px; padding-top: 1px; padding-bottom: 1px; }
 
+/* periodisation badge: "heavy push" over "WK:1/4" (same on Log and History) */
+.badge.phase2 { display: inline-flex; flex-direction: column; align-items: flex-end; line-height: 1.15; padding-top: 3px; padding-bottom: 3px; }
+.badge.phase2 .wk { font-size: 0.82em; opacity: 0.75; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+/* how long the session took: "1h 09m" with the seconds small */
+.dur { font-size: 13px; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+.dur small { font-size: 0.78em; opacity: 0.8; }
+
 /* Timeline tab */
 .tl-page.h { max-width: 1040px; }
 .tl-controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 8px; }
