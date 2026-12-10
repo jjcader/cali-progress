@@ -1,4 +1,4 @@
-const V='cali-m6b16352c';const SHELL=['./','index.html','app.js?v=m6b16352c','app.css?v=m6b16352c','manifest.webmanifest','icon-180.png','icon-192.png'];
+const V='cali-m6b1915a4';const SHELL=['./','index.html','app.js?v=m6b1915a4','app.css?v=m6b1915a4','manifest.webmanifest','icon-180.png','icon-192.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!=='cali-fonts').map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('message',e=>{if(e.data==='skip')self.skipWaiting()});
